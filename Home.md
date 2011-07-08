@@ -2,6 +2,22 @@
 
 There are a few questions which people regularly ask. This is probably the best place to find an answer.
 
+## How do I access this extension?
+
+In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
+**Alternatively,** you can type chrome://extensions/ into the address bar.
+
+Scroll down to `New Tab Redirect!` and click `Options`.
+
+**Alternatively,** you can navigate directly to the options page: chrome-extension://icpgjfneehieebagbmdbhnlpiopdcmna/options.html This is where Chrome takes you when you click the Options link, as defined in manifest.json
+
+## How do I remove this extension?
+
+In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
+**Alternatively,** you can type chrome://extensions/ into the address bar.
+
+Scroll down to `New Tab Redirect!` and click `Uninstall`.
+
 ## Why doesn't the URL bar focus?
 
 For security reasons, Google Chrome does not allow extensions to access certain parts of the browser. This has nothing to do with New Tab Redirect, and has everything to do with Chrome itself.
@@ -43,3 +59,6 @@ Mac:
 `Macintosh HD\Users\**username**\Library\Application Support\Google\Chrome\Default\Extensions\icpgjfneehieebagbmdbhnlpiopdcmna\1.0.0.38\options.js`
 
 Of course, you would need to modify "1.0.0.38" with whatever version you have installed. Also, different versions of Chrome may maintain the version numbers differently. Once you are in the folder which begins with "icp..." you should be able to enter the folder with the highest version number to make any local changes.
+
+# Other Pages
+[[Introduction|Intro]]
