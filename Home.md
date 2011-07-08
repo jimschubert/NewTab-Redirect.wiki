@@ -82,6 +82,7 @@ Mike Sheppard writes:
 > Simple.
 
 ## Add a 'Hotkey' to access apps
+*This isn't a 'Hotkey' like CTRL+E, I just couldn't think of another word for misusing a search engine shortcut*
 
 Before Google Chrome existed, I used Firefox.  I loved the ability to add shortcut keys to bookmarks.  You can do this to add a **shortcut** to your original new tab page:
 
