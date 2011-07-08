@@ -60,5 +60,45 @@ Mac:
 
 Of course, you would need to modify "1.0.0.38" with whatever version you have installed. Also, different versions of Chrome may maintain the version numbers differently. Once you are in the folder which begins with "icp..." you should be able to enter the folder with the highest version number to make any local changes.
 
+# Tips
+
+## Bookmark Google's New Tab page!
+
+This extension was written before the Google Web Store was launched, so **losing** the original new tab page wasn't a big problem.  You may notice that once you replace your new tab page, there's not really a way to access your apps any longer.  One solution is to bookmark the original new tab page and use that bookmark when you need to access your apps.  (The thought being you use your new tab more often than apps)
+
+Mike Sheppard writes:
+
+> Helpful Tip: Any apps you install are shown on the original Google New Tab page.
+> New Tab Redirect takes over that function and it’s then difficult to get to your apps.
+> SOLUTION: *Before* installing New Tab Redirect, click + for a new tab; click the star at right end
+> of omnibar (address bar) to create a bookmark. Right click this New Tab bookmark and choose Edit.
+>  
+> Put in whatever name you want (I chose Google New Tab) and for URL enter “chrome-internal://newtab/”
+> without the quote marks. NOW install New Tab Redirect.
+>  
+> When you click the + for a new tab, you get your chosen page.
+> If you click “Google New Tab”, you get the page with Apps, Web Store, Most Visited, etc.
+>  
+> Simple.
+
+## Add a 'Hotkey' to access apps
+
+Before Google Chrome existed, I used Firefox.  I loved the ability to add shortcut keys to bookmarks.  You can do this to add a **shortcut** to your original new tab page:
+
+ - Click [Wrench] -> Preferences
+ - Select the **Basic** tab
+ - Click **Manage Search Engines**
+ - In the box labeled **Add a new search engine**, type `NewTab`
+ - In the box labeled **Keyword**, type `apps` 
+ - In the box labeled **Url with %s in place of query**, type `chrome://newtab`
+
+Here is what you should see:  
+
+![Results of the Chrome Search Engine Shortcut](http://ipreferjim.com/images/ChromeSearchEnginesShortcut.png)
+
+Be warned, adding too many shortcuts this way will prevent you from being able to type that single word into the address bar to perform a search.  You may never need to search for the single term 'apps', but if you find that you've created a term that opens a shortcut, Chrome has an internal query term: `?`.  To use this to query 'apps', for example, you would type into the search bar: `? apps` and hit enter.
+
+Now, you can have your new tab be whatever page you want, and whenever you want to access the original New Tab Page for apps, you just type `apps` in the address bar and hit enter.
+
 # Other Pages
 [[Introduction|Intro]]
