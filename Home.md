@@ -2,6 +2,9 @@
 
 There are a few questions which people regularly ask. This is probably the best place to find an answer.
 
+I've also started compiling a list of questions users have asked and I answer directly [[here|Other-Questions]].
+
+# FAQs
 ## How do I access this extension?
 
 In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
