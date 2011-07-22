@@ -104,5 +104,7 @@ Be warned, adding too many shortcuts this way will prevent you from being able t
 
 Now, you can have your new tab be whatever page you want, and whenever you want to access the original New Tab Page for apps, you just type `apps` in the address bar and hit enter.
 
-# Other Pages
-[[Introduction|Intro]]
+# Other Pages  
+
+ - [[Step-by-Step development guide|Intro]]
+ - [[Your Questions Answered|Other-Questions]]
