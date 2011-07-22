@@ -32,7 +32,7 @@ Point 2 is important because I personally like to switch between _about:version_
 This method (your suggestion) is exactly how example New Tab override pages are shown in the Developer's Guide for Google Chrome Extensions.  If you're interested in "packing" your own extension, you can download the source code to the iGoogle New Tab Page [here](http://code.google.com/chrome/extensions/samples.html#0ea1588bd07b20338fc21f725de1542a5fdf9726), change the link's location in the html file, then navigate to chrome://extensions, click developer mode then "Load unpacked extension" and browse to your file.  BAM! you have your own, instant-loading New Tab override page!!
 
 
-## Keith writes:  <a name="keith_iframes">¶</a>
+## Keith writes:  <a name="keith_iframes"></a><a href="#keith_iframes">¶</a>
 
 > [the extension] is not focusing in the address bar. I think this could be achieved by loading the target page in a border-less fullsize iframe, and having the onload event set focus to the omnibox using the extension API.
 
