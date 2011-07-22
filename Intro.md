@@ -1,4 +1,4 @@
-# Introduction
+# Step-by-Step development guide
 
 ## Background
 (see http://code.google.com/chrome/extensions/overview.html for a thorough background of Chrome Extension development)
