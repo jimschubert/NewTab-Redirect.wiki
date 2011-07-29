@@ -94,7 +94,7 @@ Before Google Chrome existed, I used Firefox.  I loved the ability to add shortc
  - Click **Manage Search Engines**
  - In the box labeled **Add a new search engine**, type `NewTab`
  - In the box labeled **Keyword**, type `apps` 
- - In the box labeled **Url with %s in place of query**, type `chrome://newtab`
+ - In the box labeled **Url with %s in place of query**, type `chrome-internal://newtab`
 
 Here is what you should see:  
 
