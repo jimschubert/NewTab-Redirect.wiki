@@ -52,12 +52,12 @@ This method (your suggestion) is exactly how example New Tab override pages are 
 
 Excellent question!  I toyed with this idea when I was trying to figure out the best way to do the redirection.  There are a few reasons I decided *not* to go this route.
 
- 1) I _hate_ iframes
- 2) `chrome.omnibox.focus()` doesn't exist (read on for explanation)
- 3) JavaScript in sites would inevitably break
- 4) History would break (I'm only guessing here)
- 5) The ability to bookmark would break
- 6) The omnibox would always be empty
+ 1) I _hate_ iframes  
+ 2) `chrome.omnibox.focus()` doesn't exist (read on for explanation)  
+ 3) JavaScript in sites would inevitably break  
+ 4) History would break (I'm only guessing here)  
+ 5) The ability to bookmark would break  
+ 6) The omnibox would always be empty  
 
 *Why I hate iframes*
 An application I maintain at work was written by developers who apparently loved iframes.  I kid you not, one page is designed as a simple tree navigation on the left with a target on the right.  The content of that page (tree + target) is within an iframe. I could live with that. However, the tree is within a second iframe and the target of the tree's navigation is within a third iframe.  JavaScript is used as a very vulgar form of message passing between iframes. It is a maintenance nightmare.
