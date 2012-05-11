@@ -98,7 +98,8 @@ Before Google Chrome existed, I used Firefox.  I loved the ability to add shortc
 
 Here is what you should see:  
 
-![Results of the Chrome Search Engine Shortcut](http://ipreferjim.com/images/ChromeSearchEnginesShortcut.png)
+![Results of the Chrome Search Engine Shortcut](http://ipreferjim.com/images/ChromeSearchEnginesShortcut.png)  
+[image link](http://ipreferjim.com/images/ChromeSearchEnginesShortcut.png)
 
 Be warned, adding too many shortcuts this way will prevent you from being able to type that single word into the address bar to perform a search.  You may never need to search for the single term 'apps', but if you find that you've created a term that opens a shortcut, Chrome has an internal query term: `?`.  To use this to query 'apps', for example, you would type into the search bar: `? apps` and hit enter.
 
