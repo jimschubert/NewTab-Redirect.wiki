@@ -4,6 +4,8 @@ There are a few questions which people regularly ask. This is probably the best 
 
 I've also started compiling a list of questions users have asked and I answer directly [[here|Other-Questions]].
 
+**New!** I've added a new page for [[user-submitted videos|Videos]]. Check it out!
+
 # FAQs
 ## How do I access this extension?
 
