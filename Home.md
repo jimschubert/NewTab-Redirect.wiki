@@ -30,7 +30,7 @@ When Google Chrome automatically upgrades to version 22, you'll receive notifica
 * Reduced memory footprint
 * Disable displaying the welcome page
 
-## How do I access this extension?
+## How do I access this extension? <a name="access-ext" href="#access-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
 **Alternatively,** you can type chrome://extensions/ into the address bar.
@@ -39,14 +39,14 @@ Scroll down to `New Tab Redirect!` and click `Options`.
 
 **Alternatively,** you can navigate directly to the options page: chrome-extension://icpgjfneehieebagbmdbhnlpiopdcmna/options.html This is where Chrome takes you when you click the Options link, as defined in manifest.json
 
-## How do I remove this extension?
+## How do I remove this extension? <a name="remove-ext" href="#remove-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
 **Alternatively,** you can type chrome://extensions/ into the address bar.
 
 Scroll down to `New Tab Redirect!` and click `Uninstall`.
 
-## Why doesn't the URL bar focus?
+## Why doesn't the URL bar focus? <a name="url-focus" href="#url-focus" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 For security reasons, Google Chrome does not allow extensions to access certain parts of the browser. This has nothing to do with New Tab Redirect, and has everything to do with Chrome itself.
 
@@ -58,7 +58,7 @@ There is an experimental API for *interaction* with the omnibar. However, this i
 
 For those who want a quick and dirty way to highlight the address bar, do as I do and click CTRL+L. This will highlight the omnibar and is only difficult if you don't regularly type with both hands on home row.
 
-## How do I change the new tab page after I have installed?
+## How do I change the new tab page after I have installed? <a name="modify-ext" href="#modify-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 Accessing the options page can be done as with any other extension.
 
@@ -71,7 +71,7 @@ If you still have trouble finding the options page, you may copy/paste one of th
 
 However, I recommend becoming familiar with accessing the options pages for extensions you decide to install. Although the Chrome team has done a fairly good job of designing an extension system which provides a great deal of security, there are still extension out there which can track and maintain your personal information without your consent. This, of course, violates the terms which all developers must accept before submitting an extension to the gallery, but that doesn't stop certain people from breaking the rules. Gaining the trust of users is one reason why I've hosted the code for the extension.
 
-## How do I edit the extension's source locally?
+## How do I edit the extension's source locally? <a name="edit-ext" href="#edit-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 This is a question I've only received once so it doesn't exactly fit the "Frequently Asked" requirement to make this page. I think this is very important for everyone to know, so I'm including it anyway.
 
@@ -90,7 +90,7 @@ Of course, you would need to modify "1.0.0.38" with whatever version you have in
 
 # Tips
 
-## Bookmark Google's New Tab page!
+## Bookmark Google's New Tab page! <a name="bookmark-ext" href="#bookmark-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 This extension was written before the Google Web Store was launched, so **losing** the original new tab page wasn't a big problem.  You may notice that once you replace your new tab page, there's not really a way to access your apps any longer.  One solution is to bookmark the original new tab page and use that bookmark when you need to access your apps.  (The thought being you use your new tab more often than apps)
 
@@ -109,7 +109,7 @@ Mike Sheppard writes:
 >  
 > Simple.
 
-## Add a 'Hotkey' to access apps
+## Add a 'Hotkey' to access apps <a name="hotkey" href="#hotkey" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 *This isn't a 'Hotkey' like CTRL+E, I just couldn't think of another word for misusing a search engine shortcut*
 
 Before Google Chrome existed, I used Firefox.  I loved the ability to add shortcut keys to bookmarks.  You can do this to add a **shortcut** to your original new tab page:
