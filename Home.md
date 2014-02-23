@@ -8,28 +8,6 @@ I've also started compiling a list of questions users have asked and I answer di
 
 # FAQs
 
-## 9/17/2012 - What Happened?
-
-If you've recently noticed New Tab Redirect automatically installed and doesn't work or has been removed, this is probably because v2.0 has been pushed to the Chrome Web Store and has a minimum Chrome version requirement of 22 (currently in beta).
-
-The extension shouldn't be upgraded to an invalid version in the background. If it is, do the following:
-
-1. Download and extract [version 1.0.5](https://github.com/downloads/jimschubert/NewTab-Redirect/newtab-redirect-1.05.zip) to some directory
-2. Navigate to `chrome://extensions`
-3. Enable *Developer Mode*
-4. Choose *Load Unpacked Extension*
-5. Browse to (and select) the extracted 1.0.5 directory
-
-You'll need to re-enter your custom URL.
-
-When Google Chrome automatically upgrades to version 22, you'll receive notification (a New Tab Redirect welcome page). The changes to the extension are well worth this trouble:
-
-* Fixed incognito mode
-* (Optional) Sync URL across browsers via Chrome Sync
-* Numerous translations
-* Reduced memory footprint
-* Disable displaying the welcome page
-
 ## How do I access this extension? <a name="access-ext" href="#access-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
