@@ -1,5 +1,18 @@
 ["Why doesn't the URL Focus/Highlight?"](https://github.com/jimschubert/NewTab-Redirect/wiki#wiki-why-doesnt-the-url-bar-focus-)
 
+Once installed from Chrome Web Store, New Tab Redirect can be found:
+
+Linux: 
+`~/.config/google-chrome/Default/Extensions/icpgjfneehieebagbmdbhnlpiopdcmna/`
+
+Windows: 
+`C:\Users\**username**\AppData\Local\Google\Chrome\User Data\Default\Extensions\icpgjfneehieebagbmdbhnlpiopdcmna\`
+
+Mac: 
+`Macintosh HD\Users\**username**\Library\Application Support\Google\Chrome\Default\Extensions\icpgjfneehieebagbmdbhnlpiopdcmna\`
+
+Where `**username**` is the name of your computer's login/username. Within this directory are installed versions. For example, v2.2 will be in a folder named `2.2`. All source from this repository is located under this directory.
+
 # Introduction
 
 There are a few questions which people regularly ask. This is probably the best place to find an answer.
@@ -61,7 +74,7 @@ Linux:
 `~/.config/google-chrome/Default/Extensions/icpgjfneehieebagbmdbhnlpiopdcmna/1.0.0.38_0/options.js`
 
 Windows: 
-`C:\Users\**username**\AppData?\Local\Google\Chrome\User Data\Default\Extensions\icpgjfneehieebagbmdbhnlpiopdcmna\1.0.0.38_0\options.js`
+`C:\Users\**username**\AppData\Local\Google\Chrome\User Data\Default\Extensions\icpgjfneehieebagbmdbhnlpiopdcmna\1.0.0.38_0\options.js`
 
 Mac: 
 `Macintosh HD\Users\**username**\Library\Application Support\Google\Chrome\Default\Extensions\icpgjfneehieebagbmdbhnlpiopdcmna\1.0.0.38\options.js`
@@ -109,6 +122,37 @@ Here is what you should see:
 Be warned, adding too many shortcuts this way will prevent you from being able to type that single word into the address bar to perform a search.  You may never need to search for the single term 'apps', but if you find that you've created a term that opens a shortcut, Chrome has an internal query term: `?`.  To use this to query 'apps', for example, you would type into the search bar: `? apps` and hit enter.
 
 Now, you can have your new tab be whatever page you want, and whenever you want to access the original New Tab Page for apps, you just type `apps` in the address bar and hit enter.
+
+# For hackers
+
+Some users want non-redirect functionality. The way this extension is intended to work is to allow everyday Chrome users to define a new URL they want to load in a new tab. It does this by loading `redirect.html`, loading the saved URL from local/sync storage, then redirecting to that page. Sometimes, this HTML redirect can cause issues. For example, if a user wants *only* a blank page, a redirect to `about:blank` will cause the address bar to lose focus **or** focus and typing appends to the end of 'about:blank'.
+
+I've added two example new tab replacement extensions. These can be enabled in one of two ways.
+
+## Save locally
+
+These instructions are for the **empty** example. Follow the same directions for **redirect**, updating filenames below accordingly.
+
+1. Create a directory under your user's Documents directory called `empty`. (We'll refer to this as `Documents/empty`)
+2. Save [empty.html](https://raw.github.com/jimschubert/NewTab-Redirect/master/examples/empty/empty.html) as `Documents/empty/empty.html`.
+3. Save [manifest.txt](https://raw.github.com/jimschubert/NewTab-Redirect/master/examples/empty/manifest.txt) as `Documents/empty/manifest.json` (note: saved filename ends in .json, not .txt)
+4. Navigate to `chrome://extensions`
+5. Check 'Developer mode' if it is not checked
+6. Click 'Load Unpacked Extension'
+7. Select `Documents/empty` directory
+
+Once loaded, every new tab page will be an empty white page. If you have other extensions enabled which override the new tab page (like New Tab Redirect), you should disable those extensions.
+
+## Referenced in New Tab Redirect
+
+If you have New Tab Redirect installed (v2.2 or higher), you can point to these files directly. Refer to the locations at the top of this page for your operating system. I'll refer to the New Tab Redirect location as `[NTR]`.
+
+1. Navigate to `[NTR]\examples\empty`
+2. Rename `manifest.txt` to manifest.json`
+3. Navigate to `chrome://extensions`
+4. Check 'Developer mode' if it is not checked
+5. Click 'Load Unpacked Extension'
+6. Select `[NTR]\examples\empty` directory
 
 # Other Pages  
 
