@@ -1,3 +1,5 @@
+["Why doesn't the URL Focus/Highlight?"](https://github.com/jimschubert/NewTab-Redirect/wiki#wiki-why-doesnt-the-url-bar-focus-)
+
 # Introduction
 
 There are a few questions which people regularly ask. This is probably the best place to find an answer.
