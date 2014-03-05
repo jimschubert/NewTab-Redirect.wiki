@@ -2,7 +2,17 @@
 
 You may notice New Tab Redirect 3.0 requires additional permissions. In addition to the previous `tabs` and `storage` permissions, it now requires "topSites", "management", "bookmarks", and "chrome://favicon/". In accordance with [Chrome's recent extension constraints](http://blog.chromium.org/2013/12/keeping-chrome-extensions-simple.html), I've had to provide a single visible UI for the user. This visible UI is a customized APPs page that includes functionality similar to the New Tab Page that was changed in Chrome 33. This is a feature that I've received many emails about. Using the New Tab Redirect Apps page, you also gain focus of the address bar and immediate search capabilities (another feature users wanted with the `chrome://apps` redirect).  Now, the extension has a single visible UI and maintains it's one focus (allowing the user to dynamically define a page to load in the new tab). While the extra permissions aren't required for, say, redirecting to Facebook, they're still required for the default visible UI that you still have an option to override.
 
+# Introduction
+
+There are a few questions which people regularly ask. This is probably the best place to find an answer.
+
+I've also started compiling a list of questions users have asked and I answer directly [[here|Other-Questions]].
+
+**New!** I've added a new page for [[user-submitted videos|Videos]]. Check it out!
+
 ["Why doesn't the URL Focus/Highlight?"](https://github.com/jimschubert/NewTab-Redirect/wiki#wiki-why-doesnt-the-url-bar-focus-)
+
+## Extension install paths
 
 Once installed from Chrome Web Store, New Tab Redirect can be found:
 
@@ -16,15 +26,6 @@ Mac:
 `Macintosh HD\Users\**username**\Library\Application Support\Google\Chrome\Default\Extensions\icpgjfneehieebagbmdbhnlpiopdcmna\`
 
 Where `**username**` is the name of your computer's login/username. Within this directory are installed versions. For example, v2.2 will be in a folder named `2.2`. All source from this repository is located under this directory.
-
-# Introduction
-
-There are a few questions which people regularly ask. This is probably the best place to find an answer.
-
-I've also started compiling a list of questions users have asked and I answer directly [[here|Other-Questions]].
-
-**New!** I've added a new page for [[user-submitted videos|Videos]]. Check it out!
-
 # FAQs
 
 ## How do I access this extension? <a name="access-ext" href="#access-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
