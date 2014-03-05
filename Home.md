@@ -2,6 +2,21 @@
 
 You may notice New Tab Redirect 3.0 requires additional permissions. In addition to the previous `tabs` and `storage` permissions, it now requires "topSites", "management", "bookmarks", and "chrome://favicon/". In accordance with [Chrome's recent extension constraints](http://blog.chromium.org/2013/12/keeping-chrome-extensions-simple.html), I've had to provide a single visible UI for the user. This visible UI is a customized APPs page that includes functionality similar to the New Tab Page that was changed in Chrome 33. This is a feature that I've received many emails about. Using the New Tab Redirect Apps page, you also gain focus of the address bar and immediate search capabilities (another feature users wanted with the `chrome://apps` redirect).  Now, the extension has a single visible UI and maintains it's one focus (allowing the user to dynamically define a page to load in the new tab). While the extra permissions aren't required for, say, redirecting to Facebook, they're still required for the default visible UI that you still have an option to override.
 
+### Don't want version 3.0 with all the permissions
+
+Sorry to hear that, but I fully understand. I once had a favorite extension that enabled Google Cloud Print before it was integrated into the browser. That extension had access to every visited page, and the developer added some third-party JavaScript that delivered my browser activity to 'suggest ads or coupons'. That's not something I opted into. Unfortunately, there's no way to 'opt-in' to providing a clear, understandable functionality like giving you a new tab page when the extension overrides a new tab.
+
+You can disable New Tab Redirect 3.0 and manually install version 2.2.  Here's how:
+
+1. Download the old version https://github.com/jimschubert/NewTab-Redirect/archive/v2.2.zip
+2. Unzip that file to some directory (whatever you chose)
+3. Go to `chrome://extensions` and check developer mode
+4. Click `load unpackaged extension...` and select the extracted contents
+
+Chrome will consider this a completely different extension, so your synced URL won't sync any longer. Also, if you manually install on another machine, the URL will no longer sync between machines.
+
+I won't be maintaining version 2.2. I'm sorry to see users leave because of the extra permissions, but like I said I completely understand. I'm 100% trustworthy and will continue to reject offers to purchase the extension or enter into some 'relationship' with anyone regarding the extension (of which I've had nearly 100 total)... but you don't know me and don't need to enable permissions you're not comfortable with. That's smart browsing and totally the write mindset to have on the internet.
+
 # Introduction
 
 There are a few questions which people regularly ask. This is probably the best place to find an answer.
