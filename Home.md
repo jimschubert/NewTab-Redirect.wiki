@@ -130,7 +130,7 @@ Be warned, adding too many shortcuts this way will prevent you from being able t
 
 Now, you can have your new tab be whatever page you want, and whenever you want to access the original New Tab Page for apps, you just type `apps` in the address bar and hit enter.
 
-# For hackers
+# For coders or people who aren't afraid to hack away at code
 
 Some users want non-redirect functionality. The way this extension is intended to work is to allow everyday Chrome users to define a new URL they want to load in a new tab. It does this by loading `redirect.html`, loading the saved URL from local/sync storage, then redirecting to that page. Sometimes, this HTML redirect can cause issues. For example, if a user wants *only* a blank page, a redirect to `about:blank` will cause the address bar to lose focus **or** focus and typing appends to the end of 'about:blank'.
 
