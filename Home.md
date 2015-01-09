@@ -88,6 +88,28 @@ Mac:
 
 Of course, you would need to modify "1.0.0.38" with whatever version you have installed. Also, different versions of Chrome may maintain the version numbers differently. Once you are in the folder which begins with "icp..." you should be able to enter the folder with the highest version number to make any local changes.
 
+## Page focus on file:// redirects?
+
+As a user reported, when redirecting to a local file the page won't receive focus. If you'd like the page to receive focus, you'll need to host the file on your machine through a web server. The simplest way I know how to do this is to [install nginx](http://wiki.nginx.org/Install) and use the following server configuration for localhost:
+
+```
+server {
+    listen       80;
+    server_name  localhost;
+
+    access_log  logs/localhost.access.log  main;
+
+    location / {
+        root /path/to/file/location;
+        index your_file.ext;
+    }
+}
+```
+
+Replace `/path/to/file/location` with the full path to your file and `your_file.ext` with the name of the file you're redirecting to. Navigate to http://localhost and verify that you see your local file.
+
+I'm assuming here that people using their own local HTML or other file are more of a power user than most, and that installing a web server on your machine won't be a big deal. **However**, any software you install can impose certain security risks. Setting the server name to `localhost` in nginx only allows access to your file from on your computer. This doesn't mean that nginx is bulletproof. Be sure to investigate whether or not this option is valid and you're comfortable with the consequences.
+
 # Tips
 
 ## Bookmark Google's New Tab page! <a name="bookmark-ext" href="#bookmark-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
