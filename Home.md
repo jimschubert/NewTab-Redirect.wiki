@@ -33,7 +33,7 @@ Where `**username**` is the name of your computer's login/username. Within this 
 ## How do I access this extension? <a name="access-ext" href="#access-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
-**Alternatively,** you can type chrome://extensions/ into the address bar.
+**Alternatively,** you can type `chrome://extensions/?id=icpgjfneehieebagbmdbhnlpiopdcmna` into the address bar.
 
 Scroll down to `New Tab Redirect!` and click `Options`.
 
