@@ -35,16 +35,16 @@ Where `**username**` is the name of your computer's login/username. Within this 
 In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
 **Alternatively,** you can type `chrome://extensions/?id=icpgjfneehieebagbmdbhnlpiopdcmna` into the address bar.
 
-Scroll down to `New Tab Redirect!` and click `Options`.
+Scroll down (if necessary) to `New Tab Redirect!` and click `Options`.
 
 **Alternatively,** you can navigate directly to the options page: chrome-extension://icpgjfneehieebagbmdbhnlpiopdcmna/options.html This is where Chrome takes you when you click the Options link, as defined in manifest.json
 
 ## How do I remove this extension? <a name="remove-ext" href="#remove-ext" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
 In the top-right of your Google Chrome browser, click the Wrench icon, then select Tools -> Extensions.  A new tab will appear. 
-**Alternatively,** you can type chrome://extensions/ into the address bar.
+**Alternatively,** you can type `chrome://extensions/?id=icpgjfneehieebagbmdbhnlpiopdcmna` into the address bar.
 
-Scroll down to `New Tab Redirect!` and click `Uninstall`.
+Scroll down (if necessary) to `New Tab Redirect!` and click `Uninstall`.
 
 ## Why doesn't the URL bar focus? <a name="url-focus" href="#url-focus" class="anchor"><span class="mini-icon mini-icon-link"></span></a>
 
